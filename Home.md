@@ -7,6 +7,8 @@ Forum thread: https://forum.kerbalspaceprogram.com/index.php?/topic/103963-scatt
 ***
 ### General
 * [What is Scatterer](https://github.com/LGhassen/Scatterer/wiki/Scatterer)
+
+### Configuration
 * [Config](https://github.com/LGhassen/Scatterer/wiki/Config)
 
 ### Issue Workarounds
