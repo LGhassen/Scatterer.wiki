@@ -1,3 +1,11 @@
-Scatterer is a graphical mod created primarily to add realistic [https://en.wikipedia.org/wiki/Rayleigh_scattering](atmospheric scattering) to Kerbal Space Program.
+Scatterer is a graphical mod created primarily to add realistic [atmospheric scattering](https://en.wikipedia.org/wiki/Rayleigh_scattering) to Kerbal Space Program.
 
-The mod was subsequently extended with other graphical effects that add to the game's atmosphere and now covers the following: 
+The mod was based on [https://proland.inrialpes.fr/](Proland)'s unity [port](https://github.com/Scrawk/Proland-To-Unity). As such, it features a lot of code from both.
+
+The mod was subsequently extended with other graphical effects that add to the game's atmosphere and now covers the following effects:
+* Atmospheric Scattering
+* Water shaders (with transparency, whitecaps and sky reflections)
+* Underwater fog
+* Sunflare shader
+* Sunset lighting
+* Eclipses (WIP)
