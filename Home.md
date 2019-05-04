@@ -12,6 +12,6 @@ Forum thread: https://forum.kerbalspaceprogram.com/index.php?/topic/103963-scatt
 * [Config](https://github.com/LGhassen/Scatterer/wiki/Config)
 
 ### Issue Workarounds
-* [Rescale](https://github.com/LGhassen/Scatterer/wiki/Rescale)
+* [Rescale](https://github.com/LGhassen/Scatterer/wiki/Rescale-RSS)
 
 ### Features and concepts
