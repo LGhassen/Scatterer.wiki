@@ -18,7 +18,7 @@ Set to True or False, when enabled will show eclipse effects on the atmosphere a
 
 Set to True or False, when enabled will enable the game's terrain to cast shadows (the game's terrain doesn't cast shadows by default), and increase the distance shadows are visible from.
 
-#### shadowNormalBias = and shadowBias
+#### shadowNormalBias and shadowBias
 
 Settings to fine-tune the shadows and fix artifacts. These are unity settings which are explained and detailed [here](https://docs.unity3d.com/Manual/ShadowOverview.html)
 Only applied if terrainShadows are activated.
