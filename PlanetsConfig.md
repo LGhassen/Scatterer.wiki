@@ -1,0 +1,1 @@
+This section describes how to configure planets, it is aimed at modders and advanced users
