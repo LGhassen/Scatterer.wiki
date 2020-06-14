@@ -1,6 +1,36 @@
 This section describes the basic mod settings, it's aimed at end-users
 
-***
+- [Accessing the settings:](#accessing-the-settings-)
+- [Settings description:](#settings-description-)
+  * [Menu scroll section height](#menu-scroll-section-height)
+  * [Ocean tab:](#ocean-tab-)
+    + [Ocean shaders toggle (useOceanShaders)](#ocean-shaders-toggle--useoceanshaders-)
+    + [Fourier grid size (m_fourierGridSize)](#fourier-grid-size--m-fouriergridsize-)
+    + [Sky reflections (oceanSkyReflections)](#sky-reflections--oceanskyreflections-)
+    + [Surface receives shadows (shadowsOnOcean)](#surface-receives-shadows--shadowsonocean-)
+    + [Secondary lights compatibility (oceanPixelLights)](#secondary-lights-compatibility--oceanpixellights-)
+    + [Underwater caustics](#underwater-caustics)
+  * [Sunflare tab:](#sunflare-tab-)
+    + [Lens flare shader (fullLensFlareReplacement)](#lens-flare-shader--fulllensflarereplacement-)
+  * [Lighting tab:](#lighting-tab-)
+    + [Eclipses (useEclipses)](#eclipses--useeclipses-)
+    + [Kopernicus ring shadows (useRingShadows)](#kopernicus-ring-shadows--useringshadows-)
+    + [Disabled scaled space ambient light (disableAmbientLight)](#disabled-scaled-space-ambient-light--disableambientlight-)
+    + [Sunlight extinction (sunlightExtinction)](#sunlight-extinction--sunlightextinction-)
+    + [Dim light underwater (underwaterLightDimming)](#dim-light-underwater--underwaterlightdimming-)
+  * [Shadows tab:](#shadows-tab-)
+    + [1.9 Directx11 flickering shadows fix](#19-directx11-flickering-shadows-fix)
+    + [Long-distance Terrain shadows (terrainShadows)](#long-distance-terrain-shadows--terrainshadows-)
+    + [Shadows distance (shadowsDistance)](#shadows-distance--shadowsdistance-)
+    + [Shadowmap resolution](#shadowmap-resolution)
+    + [Shadow cascade splits](#shadow-cascade-splits)
+    + [Shadow bias and Normal bias](#shadow-bias-and-normal-bias)
+  * [EVE Clouds tab:](#eve-clouds-tab-)
+    + [Integrate effects with EVE clouds](#integrate-effects-with-eve-clouds)
+  * [Camera tab:](#camera-tab-)
+    + [Override Near ClipPlane](#override-near-clipplane)
+  * [Settings not exposed by the UI:](#settings-not-exposed-by-the-ui-)
+    + [autosavePlanetSettingsOnSceneChange](#autosaveplanetsettingsonscenechange)
 
 ### Accessing the settings:
 
