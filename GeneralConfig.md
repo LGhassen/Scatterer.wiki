@@ -60,6 +60,8 @@ Set to power of two, max is 256. Size of the fourier grid used for the ocean sur
 
 Comparison (left 64, right 128):
 
+![](https://i.imgur.com/ep9hRA2.jpg)
+
 ##### Sky reflections (oceanSkyReflections)
 
 Set to True or False, when enabled the custom ocean surface will reflect the sky, giving it a much more realistic look.
