@@ -52,6 +52,8 @@ Set to True or False, when enabled will replace the game's ocean with a custom o
 
 Comparison (left stock, right scatterer):
 
+![](https://i.imgur.com/rOn1Xhf.jpg)
+
 ##### Fourier grid size (m_fourierGridSize)
 
 Set to power of two, max is 256. Size of the fourier grid used for the ocean surface. Basically 64 is faster but the ocean surface may look to be repeating, 128 is the sweet spot between quality performance, 256 is the highest quality.
