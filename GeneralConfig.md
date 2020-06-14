@@ -4,7 +4,8 @@ This section describes the basic mod settings, it's aimed at end-users
 
 ### Accessing the settings:
 
-Settings can be accessed from the KSC menu by clicking on the scatterer [button](https://i.imgur.com/zJgtKks.png).
+Settings can be accessed from the KSC menu by clicking on the scatterer button
+![](https://i.imgur.com/zJgtKks.png)
 
 Or by editing directly the config file scatterer/config/config.cfg
 
