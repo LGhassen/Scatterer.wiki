@@ -44,6 +44,8 @@ Or by editing directly the config file scatterer/config/config.cfg
 
 #### Menu scroll section height
 
+The height of the scrollable section when editing config points in-game
+
 #### Ocean tab:
 
 ##### Ocean shaders toggle (useOceanShaders)
