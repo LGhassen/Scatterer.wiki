@@ -68,6 +68,8 @@ Comparison (left Off, right On):
 
 ![](https://i.imgur.com/MiQEGue.jpg)
 
+When off, the ocean will take it's reflected color from the precomputed irradiance texture, which may look different dependent on setting.
+
 Performance impact of this setting is negligible.
 
 ##### Surface receives shadows (shadowsOnOcean)
