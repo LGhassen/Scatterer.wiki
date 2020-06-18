@@ -42,10 +42,6 @@ Or by editing directly the config file scatterer/config/config.cfg
 
 ### Settings description:
 
-#### Menu scroll section height
-
-The height of the scrollable section when editing config points in-game
-
 #### Ocean tab:
 
 ##### Ocean shaders toggle (useOceanShaders)
@@ -145,3 +141,6 @@ Only applied if terrainShadows are activated.
 
 Whether or not to auto-save planet and configpoint settings made trhough the UI on scene change. Will not work if the planet is configured through a ModuleManager patch and may write settings to one of the stock configs. Set to True or False.
 
+#### Menu scroll section height
+
+The height of the scrollable section of the UI when editing config points in-game.
