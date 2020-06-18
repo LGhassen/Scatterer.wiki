@@ -64,7 +64,11 @@ Comparison (left 64, right 128):
 
 Set to True or False, when enabled the custom ocean surface will reflect the sky, giving it a much more realistic look.
 
-TODO: pictures of before/after
+Comparison (left Off, right On):
+
+![](https://i.imgur.com/MiQEGue.jpg)
+
+Performance impact of this setting is negligible.
 
 ##### Surface receives shadows (shadowsOnOcean)
 
