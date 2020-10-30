@@ -130,7 +130,7 @@ Distance in meters at which shadows will be visible. Note: Increasing the distan
 
 ##### Shadow bias and Normal bias
 
-Settings to fine-tune the shadows and fix artifacts. These are unity settings which are explained and detailed [here](https://docs.unity3d.com/Manual/ShadowOverview.html)
+Settings to fine-tune the shadows and fix artifacts. These are unity settings which are explained and detailed [here](https://docs.unity3d.com/540/Documentation/Manual/ShadowOverview.html)
 Only applied if terrainShadows are activated.
 
 #### EVE Clouds tab:
