@@ -60,7 +60,7 @@ Set to power of two, max is 256. Size of the fourier grid used for the ocean sur
 
 Comparison (left 64, right 128):
 
-![](https://i.imgur.com/ep9hRA2.jpg)
+![](https://i.imgur.com/a2t2TrX.jpg)
 
 ##### Sky reflections (oceanSkyReflections)
 
@@ -78,7 +78,7 @@ Performance impact of this setting is negligible.
 
 Set to True or False, when enabled shadows appear on the custom ocean's surface.
 
-![](https://i.imgur.com/nyIvQtH.jpg)
+![](https://i.imgur.com/OsKTadu.jpg)
 
 ##### Secondary lights compatibility (oceanPixelLights)
 
@@ -93,7 +93,7 @@ Set to True or False, when enabled, caustics appear on underwater surfaces.
 ##### Underwater light rays
 
 
-![](https://i.imgur.com/FcEtHkD.jpg)
+![](https://i.imgur.com/AhQpMCZ.jpg)
 
 ##### Waves interact with ships
 
