@@ -3,6 +3,7 @@ This section describes the basic mod settings, it's aimed at end-users
 - [Accessing the settings:](#accessing-the-settings-)
 - [Settings description:](#settings-description-)
   * [Menu scroll section height](#menu-scroll-section-height)
+  * [Scattering tab:](#scattering-tab-)
   * [Ocean tab:](#ocean-tab-)
     + [Ocean shaders toggle (useOceanShaders)](#ocean-shaders-toggle--useoceanshaders-)
     + [Fourier grid size (m_fourierGridSize)](#fourier-grid-size--m-fouriergridsize-)
@@ -43,6 +44,8 @@ Settings can be accessed from the KSC menu by clicking on the scatterer button
 Or by editing directly the config file scatterer/config/config.cfg
 
 ### Settings description:
+
+#### Scattering tab:
 
 #### Ocean tab:
 
