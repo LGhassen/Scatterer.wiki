@@ -78,13 +78,22 @@ Performance impact of this setting is negligible.
 
 Set to True or False, when enabled shadows appear on the custom ocean's surface.
 
+![](https://i.imgur.com/nyIvQtH.jpg)
+
 ##### Secondary lights compatibility (oceanPixelLights)
 
 Set to True or False, when enabled, secondary lights (ie ship, kerbal lights) will illuminate the ocean surface.
 
 ##### Underwater caustics
 
+Set to True or False, when enabled, caustics appear on underwater surfaces.
+
+![](https://i.imgur.com/NZrIyNl.jpg)
+
 ##### Underwater light rays
+
+
+![](https://i.imgur.com/FcEtHkD.jpg)
 
 ##### Waves interact with ships
 
