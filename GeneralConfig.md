@@ -68,7 +68,7 @@ Set to True or False, when enabled the custom ocean surface will reflect the sky
 
 Comparison (left Off, right On):
 
-![](https://i.imgur.com/MiQEGue.jpg)
+![](https://i.imgur.com/b6Qklg8.jpg)
 
 When off, the ocean will take it's reflected color from the precomputed irradiance texture, which may look different dependent on setting.
 
