@@ -88,7 +88,7 @@ Set to True or False, when enabled, secondary lights (ie ship, kerbal lights) wi
 
 Set to True or False, when enabled, caustics appear on underwater surfaces.
 
-![](https://i.imgur.com/NZrIyNl.jpg)
+![](https://i.imgur.com/tSVFPQM.jpg)
 
 ##### Underwater light rays
 
