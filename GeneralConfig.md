@@ -10,6 +10,8 @@ This section describes the basic mod settings, it's aimed at end-users
     + [Surface receives shadows (shadowsOnOcean)](#surface-receives-shadows--shadowsonocean-)
     + [Secondary lights compatibility (oceanPixelLights)](#secondary-lights-compatibility--oceanpixellights-)
     + [Underwater caustics](#underwater-caustics)
+    + [Underwater light rays](#underwater-light-rays)
+    + [Waves interact with ships](#waves-interact-with-ships)
   * [Sunflare tab:](#sunflare-tab-)
     + [Lens flare shader (fullLensFlareReplacement)](#lens-flare-shader--fulllensflarereplacement-)
   * [Lighting tab:](#lighting-tab-)
@@ -81,6 +83,10 @@ Set to True or False, when enabled shadows appear on the custom ocean's surface.
 Set to True or False, when enabled, secondary lights (ie ship, kerbal lights) will illuminate the ocean surface.
 
 ##### Underwater caustics
+
+##### Underwater light rays
+
+##### Waves interact with ships
 
 #### Sunflare tab:
 
