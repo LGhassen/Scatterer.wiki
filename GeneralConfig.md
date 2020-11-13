@@ -93,12 +93,12 @@ Set to True or False, when enabled, caustics appear on underwater surfaces.
 
 ![](https://i.imgur.com/tSVFPQM.jpg)
 
-##### Underwater light rays
+##### Underwater light rays (unreleased, in-dev)
 
 
 ![](https://i.imgur.com/AhQpMCZ.jpg)
 
-##### Waves interact with ships
+##### Waves interact with ships (unreleased, in-dev)
 
 #### Sunflare tab:
 
