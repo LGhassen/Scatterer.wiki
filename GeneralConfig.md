@@ -4,34 +4,34 @@ This section describes the basic mod settings, it's aimed at end-users
 - [Settings description](#settings-description)
   * [Scattering tab](#scattering-tab)
   * [Ocean tab](#ocean-tab)
-    + [Ocean shaders toggle (useOceanShaders)](#ocean-shaders-toggle--useoceanshaders)
-    + [Fourier grid size (m_fourierGridSize)](#fourier-grid-size--m-fouriergridsize-)
-    + [Sky reflections (oceanSkyReflections)](#sky-reflections--oceanskyreflections-)
-    + [Surface receives shadows (shadowsOnOcean)](#surface-receives-shadows--shadowsonocean-)
-    + [Secondary lights compatibility (oceanPixelLights)](#secondary-lights-compatibility--oceanpixellights-)
+    + [Ocean shaders toggle (useOceanShaders)](#ocean-shaders-toggle-useOceanShaders)
+    + [Fourier grid size (m_fourierGridSize)](#fourier-grid-size-m_fouriergridsize)
+    + [Sky reflections (oceanSkyReflections)](#sky-reflections-oceanskyreflections)
+    + [Surface receives shadows (shadowsOnOcean)](#surface-receives-shadows-shadowsonocean)
+    + [Secondary lights compatibility (oceanPixelLights)](#secondary-lights-compatibility-oceanpixellights)
     + [Underwater caustics](#underwater-caustics)
     + [Underwater light rays](#underwater-light-rays)
     + [Waves interact with ships](#waves-interact-with-ships)
-  * [Sunflare tab](#sunflare-tab-)
-    + [Lens flare shader (fullLensFlareReplacement)](#lens-flare-shader--fulllensflarereplacement-)
-  * [Lighting tab](#lighting-tab-)
-    + [Eclipses (useEclipses)](#eclipses--useeclipses-)
-    + [Kopernicus ring shadows (useRingShadows)](#kopernicus-ring-shadows--useringshadows-)
-    + [Disabled scaled space ambient light (disableAmbientLight)](#disabled-scaled-space-ambient-light--disableambientlight-)
-    + [Sunlight extinction (sunlightExtinction)](#sunlight-extinction--sunlightextinction-)
-    + [Dim light underwater (underwaterLightDimming)](#dim-light-underwater--underwaterlightdimming-)
-  * [Shadows tab](#shadows-tab-)
+  * [Sunflare tab](#sunflare-tab)
+    + [Lens flare shader (fullLensFlareReplacement)](#lens-flare-shader-fulllensflarereplacement)
+  * [Lighting tab](#lighting-tab)
+    + [Eclipses (useEclipses)](#eclipses-useeclipses)
+    + [Kopernicus ring shadows (useRingShadows)](#kopernicus-ring-shadows-useringshadows)
+    + [Disabled scaled space ambient light (disableAmbientLight)](#disabled-scaled-space-ambient-light-disableambientlight)
+    + [Sunlight extinction (sunlightExtinction)](#sunlight-extinction-sunlightextinction)
+    + [Dim light underwater (underwaterLightDimming)](#dim-light-underwater-underwaterlightdimming)
+  * [Shadows tab](#shadows-tab)
     + [1.9 Directx11 flickering shadows fix](#19-directx11-flickering-shadows-fix)
-    + [Long-distance Terrain shadows (terrainShadows)](#long-distance-terrain-shadows--terrainshadows-)
-    + [Shadows distance (shadowsDistance)](#shadows-distance--shadowsdistance-)
+    + [Long-distance Terrain shadows (terrainShadows)](#long-distance-terrain-shadows-terrainshadows)
+    + [Shadows distance (shadowsDistance)](#shadows-distance-shadowsdistance)
     + [Shadowmap resolution](#shadowmap-resolution)
     + [Shadow cascade splits](#shadow-cascade-splits)
     + [Shadow bias and Normal bias](#shadow-bias-and-normal-bias)
-  * [EVE Clouds tab](#eve-clouds-tab-)
+  * [EVE Clouds tab](#eve-clouds-tab)
     + [Integrate effects with EVE clouds](#integrate-effects-with-eve-clouds)
-  * [Camera tab](#camera-tab-)
+  * [Camera tab](#camera-tab)
     + [Override Near ClipPlane](#override-near-clipplane)
-  * [Settings not exposed by the UI:](#settings-not-exposed-by-the-ui-)
+  * [Settings not exposed by the UI:](#settings-not-exposed-by-the-ui)
     + [autosavePlanetSettingsOnSceneChange](#autosaveplanetsettingsonscenechange)
   * [Menu scroll section height](#menu-scroll-section-height)
 
@@ -93,12 +93,15 @@ Set to True or False, when enabled, caustics appear on underwater surfaces.
 
 ![](https://i.imgur.com/tSVFPQM.jpg)
 
-##### Underwater light rays (unreleased, in-dev)
+##### Underwater light rays
 
+(currently unreleased, in-dev)
 
 ![](https://i.imgur.com/AhQpMCZ.jpg)
 
-##### Waves interact with ships (unreleased, in-dev)
+##### Waves interact with ships
+
+(currently unreleased, in-dev)
 
 #### Sunflare tab:
 
@@ -124,7 +127,11 @@ Disables the ambient light on scaledSpace planets (map/planetarium view only). T
 
 ##### Sunlight extinction (sunlightExtinction)
 
-Set to True or False
+Set to True or False. When enabled, lighting will get realistically soft and change colors when filtered by the atmosphere, mostly noticeable on sunsets and sunrises, but can be noticed anywhere with thick atmospheres.
+
+Left is disabled, right is enabled:
+![](https://i.imgur.com/uLBojEt.jpg)
+
 
 ##### Dim light underwater (underwaterLightDimming)
 
@@ -133,6 +140,8 @@ Set to True or False, Sunlight gets weaker the deeper you go underwater, until d
 #### Shadows tab:
 
 ##### 1.9 Directx11 flickering shadows fix
+
+Fix for flickering shadows in Directx11 on KSP 1.9+ (stock bug https://bugs.kerbalspaceprogram.com/issues/24995)
 
 ##### Long-distance Terrain shadows (terrainShadows)
 
