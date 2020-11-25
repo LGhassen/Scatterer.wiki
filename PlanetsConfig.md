@@ -52,6 +52,32 @@ Key values to use in the planetsList file:
 
 ### Config format
 
+An atmosphere config file has the following structure
+
+	Scatterer_atmosphere
+	{
+		Atmo
+		{
+			key = value
+			...
+		
+			configPoints
+			{
+				Item
+				{
+					key = value
+					...
+				}
+			}
+		}
+	}
+
+It has some global settings and a list of "configPoints" which will be explained below.
+
+#### Global settings
+
+#### Config points
+
 ### Generating precomputed atmospheric scattering tables
 
 ## Ocean configuration
