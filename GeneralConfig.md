@@ -4,7 +4,7 @@ This section describes the basic mod settings, it's aimed at end-users
 - [Settings description](#settings-description)
   * [Scattering tab](#scattering-tab)
   * [Ocean tab](#ocean-tab)
-    + [Ocean shaders toggle (useOceanShaders)](#ocean-shaders-toggle--useoceanshaders-)
+    + [Ocean shaders toggle (useOceanShaders)](#ocean-shaders-toggle--useoceanshaders)
     + [Fourier grid size (m_fourierGridSize)](#fourier-grid-size--m-fouriergridsize-)
     + [Sky reflections (oceanSkyReflections)](#sky-reflections--oceanskyreflections-)
     + [Surface receives shadows (shadowsOnOcean)](#surface-receives-shadows--shadowsonocean-)
