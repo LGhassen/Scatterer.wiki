@@ -35,7 +35,7 @@ This section describes the basic mod settings, it's aimed at end-users
   * [Settings not exposed by the UI:](#settings-not-exposed-by-the-ui-)
     + [autosavePlanetSettingsOnSceneChange](#autosaveplanetsettingsonscenechange)
 
-### Accessing the settings:
+### Accessing the settings
 
 Settings can be accessed from the KSC menu by clicking on the scatterer button
 
