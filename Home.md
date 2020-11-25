@@ -18,9 +18,9 @@ SpaceDock: http://spacedock.info/mod/141/scatterer
 Forum thread: https://forum.kerbalspaceprogram.com/index.php?/topic/103963-scatterer
 
 ### Configuration
-* [General mod Settings](https://github.com/LGhassen/Scatterer/wiki/GeneralConfig)
-* [Configuring Planets](https://github.com/LGhassen/Scatterer/wiki/PlanetsConfig)
-* [Configuring Sunflares](https://github.com/LGhassen/Scatterer/wiki/SunflaresConfig)
+* [General mod settings](https://github.com/LGhassen/Scatterer/wiki/GeneralConfig)
+* [Configuring planetary effects](https://github.com/LGhassen/Scatterer/wiki/PlanetsConfig)
+* [Configuring sunflares](https://github.com/LGhassen/Scatterer/wiki/SunflaresConfig)
 
 ### Issue Workarounds
 * [Rescale](https://github.com/LGhassen/Scatterer/wiki/Rescale-RSS)
