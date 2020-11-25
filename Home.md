@@ -17,12 +17,8 @@ SpaceDock: http://spacedock.info/mod/141/scatterer
 
 Forum thread: https://forum.kerbalspaceprogram.com/index.php?/topic/103963-scatterer
 
-***
-### General
-* [What is Scatterer](https://github.com/LGhassen/Scatterer/wiki/Scatterer)
-
 ### Configuration
-* [General Mod Settings](https://github.com/LGhassen/Scatterer/wiki/GeneralConfig)
+* [General mod Settings](https://github.com/LGhassen/Scatterer/wiki/GeneralConfig)
 * [Configuring Planets](https://github.com/LGhassen/Scatterer/wiki/PlanetsConfig)
 * [Configuring Sunflares](https://github.com/LGhassen/Scatterer/wiki/SunflaresConfig)
 
