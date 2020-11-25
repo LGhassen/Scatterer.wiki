@@ -45,7 +45,7 @@ Key values to use in the planetsList file:
 | flatScaledSpaceModel | If the scaled space planet (the planet as seen from high orbit or map view) should have flat, uniform atmospheric scattering, or the scattering should respect the planet's features (mountains etc), see comparison: ![](https://i.imgur.com/qHxcgPZ.jpg) Also, in some cases where the planet's model does not have enough detail, surface polygons can be shaded as features, which makes the polygonal nature result in very apparent artifacts: ![](https://i.imgur.com/bNTTCe2.jpg) in this case enable flat shading to avoid them. | "flatScaledSpaceModel = True" |
 | usesCloudIntegration | If the planet should show scattering and extinction effects on it's EVE clouds (if they are available) | "usesCloudIntegration = True" |
 | mainSunCelestialBody | The name of the celestial body of the sun lighting this planet. | "mainSunCelestialBody = Sun" |
-| sunColor | Color of sunlight, can be modified for colored suns, will affect the scattering look. | "sunColor = 1.0,1.0,1.0" |
+| sunColor | Color of sunlight, can be modified for colored suns, will affect the scattering look. | "sunColor = 1.0,1.0,1.0" for standard white sunlight |
 | eclipseCasters | A list of bodies that can cast eclipses on this planet, Items should be separated by a line break. | eclipseCasters { Item = Mun } |
 
 ## Atmosphere configuration
