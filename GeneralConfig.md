@@ -1,7 +1,7 @@
 This section describes the basic mod settings, it's aimed at end-users
 
-- [Accessing the settings:](#accessing-the-settings-)
-- [Settings description:](#settings-description-)
+- [Accessing the settings](#accessing-the-settings)
+- [Settings description](#settings-description)
   * [Menu scroll section height](#menu-scroll-section-height)
   * [Scattering tab:](#scattering-tab-)
   * [Ocean tab:](#ocean-tab-)
