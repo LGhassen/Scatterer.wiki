@@ -24,11 +24,3 @@ Forum thread: https://forum.kerbalspaceprogram.com/index.php?/topic/103963-scatt
 
 ### Issue Workarounds
 * [Rescale](https://github.com/LGhassen/Scatterer/wiki/Rescale-RSS)
-
-### Features and concepts
-* [Atmospheric Scattering](https://github.com/LGhassen/Scatterer/wiki/Scattering)
-* [Water shaders](https://github.com/LGhassen/Scatterer/wiki/Water)
-* [Sunflare](https://github.com/LGhassen/Scatterer/wiki/Sunflare)
-* [Light Extinction](https://github.com/LGhassen/Scatterer/wiki/Extinction)
-* [Eclipses](https://github.com/LGhassen/Scatterer/wiki/Eclipses)
-* [EVE cloud compatibility](https://github.com/LGhassen/Scatterer/wiki/EVE)
