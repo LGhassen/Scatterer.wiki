@@ -74,7 +74,38 @@ An atmosphere config file has the following structure
 
 It has some global settings and a list of "configPoints" which will be explained below.
 
+The game’s configNode system is used, you can add a .cfg file, or use ModuleManager patches.
+
 #### Global settings
+
+| Variable      | Description | Example |
+| ------------- |-------------  |-------|
+| name      | Name of the celestial body, has to match the name entered in the planetsList file     | "name = Kerbin"
+| assetPath | The path under GameData where the precomputed inscattering tables are located, nothing will work without this     | "assetPath = scatterer/config/Planets/Kerbin/Atmo"
+| atmosphereGlobalScale          || 
+| experimentalAtmoScale          || 
+| flattenScaledSpaceMesh          || 
+| cloudColorMultiplier          || 
+| cloudScatteringMultiplier          || 
+| cloudSkyIrradianceMultiplier          || 
+| EVEIntegration_preserveCloudColors          || 
+| volumetricsColorMultiplier          || 
+| godrayStrength          || 
+| godrayCloudAlphaThreshold|| 
+| specR       | |
+| specG       ||
+| specB       ||
+| shininess       ||
+| rimBlend          ||
+| rimpower          ||
+| Rg      | Radius of the planet used to generate the precomputed inscattering tables (refer to the section "Generating precomputed atmospheric scattering tables"). The value here isn't important, but ratio of Rt/Rg is. Upon atmosphere load the Rt and Rg will be scaled to the new planet. This way you can use for example the same atmosphere used for Kerbin on Earth without any adjustments | "Rg = 600000"
+| Rt      | Radius of the atmosphere (Rg + atmosphere height), the ratio of Rt/Rg should match what was used in the config tool (refer to the section "Generating precomputed atmospheric scattering tables")      | "Rt = 608490.375"
+| RL      | RL = Rt + epsilon, only used in the config tool, not in-game. May be saved here for reference in case you need to regenerate an atmosphere| "RL = 609000"
+| BETA_MSca      | Scatter coefficient for mie (has to match what is used in the config tool)   | "BETA_MSca = 0.004,0.004,0.004"
+| m_betaR       | Scatter coefficient for rayleigh  (has to match what is used in the config tool)     |  "m_betaR = 0.0058,0.0135,0.0331"
+| m_mieG       | Asymmetry factor for the mie phase function (can be adjusted in-game)     |  "m_mieG = 0.78"
+| HR       | Half height for the atmosphere air density (has to match what is used in the config tool)     | "HR = 10"
+| HM       | Half height for the particle density (has to match what is used in the config tool)     |  "HM = 1.20000005"
 
 #### Config points
 
