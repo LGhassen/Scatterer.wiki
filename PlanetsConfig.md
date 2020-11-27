@@ -50,6 +50,12 @@ Key values to use in the planetsList file:
 
 ## Atmosphere configuration
 
+The game’s configNode system is used, you can add a .cfg file, or use ModuleManager patches.
+
+All of these settings can be changed in-game from the scatterer UI (alt+f10/f11) apart from the settings related to the precomputed atmospherc scattering tables. Changes will be lost on scene changes unless you manually press the save button or enable the option "autosavePlanetSettingsOnSceneChange" from the general scatterer config, see: https://github.com/LGhassen/Scatterer/wiki/GeneralConfig#autosaveplanetsettingsonscenechange
+
+Note that you can't save changes to settings applied via ModuleManager patches from the UI.
+
 ### Config format
 
 An atmosphere config file has the following structure
@@ -74,17 +80,17 @@ An atmosphere config file has the following structure
 
 It has some global settings and a list of "configPoints" which will be explained below.
 
-The game’s configNode system is used, you can add a .cfg file, or use ModuleManager patches.
-
 #### Global settings
+
+The embedded images can be enlarged with right click -> view image
 
 | Variable      | Description | Example |
 | ------------- |-------------  |-------|
 | name      | Name of the celestial body, has to match the name entered in the planetsList file     | "name = Kerbin"
 | assetPath | The path under GameData where the precomputed inscattering tables are located, nothing will work without this     | "assetPath = scatterer/config/Planets/Kerbin/Atmo"
-| atmosphereGlobalScale          || 
-| experimentalAtmoScale          || 
-| flattenScaledSpaceMesh          || 
+| atmosphereGlobalScale          | Scales the atmosphere "whole cloth", including the radius where atmosphere starts. As if the atmosphere was applied to a bigger or smaller planet. Not recommended not modify. In previous versions of KSP this was useful where a planet's model was slightly smaller than the radius but this doesn't seem to be the case anymore. Comparison: Values of 1 and 1.02 ![](https://i.imgur.com/IuMdAY7.jpg)  | "atmosphereGlobalScale = 1"
+| experimentalAtmoScale          | Scales the atmosphere height without scaling the planet radius. Scaling atmospheres via the config tool can be finnicky and require regenerating the atmosphere every time, this setting can be used to scale the atmosphere without regenerating and previwing directly in-game. Essentially this rescales Rt (see below) such that Rt = Rt + (Rt-Rg) * experimentalAtmoScale. Comparison: Values of 2 and 10 ![](https://i.imgur.com/QmZLWwr.jpeg)          | "experimentalAtmoScale = 1"
+| flattenScaledSpaceMesh          | The scaled space planet is what you see from high orbit or map view, it is rendered "behind" the actual terrain. The problem is the terrain and the scaled space planet don't always match, causing the scaled planet to be visible behind terrain edges, which can result in this kind of artifact (enlarge image): ![](https://i.imgur.com/YzxZYt1.jpg) or this kind of artifact: ![](https://i.imgur.com/xlS70ol.jpg) Use this setting to flatten the scaled planet so it's hidden, 0 means no change, 1 makes the scaled planet fully flat | "flattenScaledSpaceMesh = 0.6" for the stock Kerbin
 | cloudColorMultiplier          || 
 | cloudScatteringMultiplier          || 
 | cloudSkyIrradianceMultiplier          || 
