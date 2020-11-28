@@ -5,6 +5,8 @@ This section describes how to configure planets, it is aimed at modders and adva
   * [Planets list](#planets-list)
   * [Atmosphere configuration](#atmosphere-configuration)
     + [Config format](#config-format)
+      - [Global settings](#global-settings)
+      - [Config points](#config-points)
     + [Generating precomputed atmospheric scattering tables](#generating-precomputed-atmospheric-scattering-tables)
   * [Ocean configuration](#ocean-configuration)
 
@@ -126,7 +128,7 @@ You can browse between the config points, delete and add new ones in the UI. Alw
 | Variable      | Description | Example |
 | ------------- |-------------  |-------|
 | altitude| The altitude of the given config point     | "altitude = 200"
-| skyExposure|    The exposure/brightness of the sky inscattering. Essentially the sky color is multiplied by this value before the tonemapping operation is applied on the sky, resulting in a natural feeling brightness Comparison: Brightness 0.25 vs 0.1    | "skyExposure = 0.25"
+| skyExposure|    The exposure/brightness of the sky inscattering. Essentially the sky color is multiplied by this value before the tonemapping operation is applied on the sky, resulting in a natural feeling brightness Comparison: Brightness 0.1 vs 0.25  ![](https://i.imgur.com/exGiVJc.jpg)   | "skyExposure = 0.25"
 | skyAlpha| Used to be a true alpha value, but since the switch to additive blending for the sky, this is now the same as skyExposure but applied after the tonemapping operation. Limited usefulness, but may behave a bit better than exposure for making dim/thin atmospheres | "skyAlpha = 1"
 | skyExtinctionTint|  Before we proceed, a small reminder on atmospheric scattering. Refer to the following diagram: ![](https://i.imgur.com/wkHNFAv.png) ![](https://i.imgur.com/8T6xTbD.png) ![](https://i.imgur.com/wkHNFAv.png) When light hits an atmosphere particle, a part of it is scattered away, we call this "outscattering". What remains of the incident light reaches the viewer, but it is different, less intense, and of a different color, as some of it has been scattered out, we say that this incident light has experienced "extinction". In the example of earth, the atmosphere scatters blue light, so what direct sunlight reaches us appears to be more red, especially during sunset when this incident light travels longer through the atmosphere and more of it is scattered. In the same way that light is scattered away, light from a completely different direction can be scattered towards the viewer, this is called inscattering ![](https://i.imgur.com/wkHNFAv.png)  ![](https://i.imgur.com/Pu2la34.png) ![](https://i.imgur.com/wkHNFAv.png)  If we disable sky scattering, we can see what the extinction does:  ![](https://i.imgur.com/wkHNFAv.png) ![](https://i.imgur.com/1ouD625.jpg)  ![](https://i.imgur.com/wkHNFAv.png) It appears as though the atmosphere is dimming what is directly behind it, and imparting a tint on it. This parameter (skyExtinctionTint) allows tweaking this tint. 1 is the normal tint, 0 means no tint. Comparison with values of 1, 5 and 0 respectively ![](https://i.imgur.com/wkHNFAv.png) ![](https://i.imgur.com/6n35mB5.jpg) | "skyExtinctionTint = 1"
 | scatteringExposure|       | ""
