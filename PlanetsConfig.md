@@ -98,7 +98,7 @@ The embedded images can be enlarged with right click -> view image
 | cloudSkyIrradianceMultiplier          || 
 | EVEIntegration_preserveCloudColors          || 
 | volumetricsColorMultiplier          || 
-| godrayStrength          || 
+| godrayStrength          | The strength of godrays, or how much light is occluded in the godrays. 1 will make godrays too dark, 0 means godrays will not be visible. Adjust to taste. Comparison: 0.9 vs 0.5 vs 0.25 ![](https://i.imgur.com/4nU8nkt.jpg) | 
 | godrayCloudAlphaThreshold|| 
 | specR       | |
 | specG       ||
