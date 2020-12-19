@@ -104,7 +104,7 @@ Set to True or False, when enabled, caustics appear on underwater surfaces.
 
 ##### Underwater light rays
 
-(currently unreleased, in-dev)
+Volumetric underwater light rays, derived directly from the caustics textures and config. Brightness of underwater light rays can be adjusted. Light rays respect shadows.
 
 ![](https://i.imgur.com/AhQpMCZ.jpg)
 
