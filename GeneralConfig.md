@@ -47,6 +47,14 @@ Or by editing directly the config file scatterer/config/config.cfg
 
 #### Scattering tab:
 
+##### Godrays (useGodrays)
+
+Volumetric shadows. Godrays use shadow information so the quality is directly tied to shadowmap resolution and shadow distance. Godray strength can be tweaked and godrays respect atmosphere density and optical depth. Only compatible with Directx 11 (requires the unified camera setup).
+
+Left: Godrays off. Right: Godrays on.
+
+![](https://i.imgur.com/Rl3CavI.jpg)
+
 #### Ocean tab:
 
 ##### Ocean shaders toggle (useOceanShaders)
