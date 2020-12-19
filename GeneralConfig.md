@@ -101,15 +101,25 @@ Set to True or False, when enabled, caustics appear on underwater surfaces.
 
 ##### Waves interact with ships
 
-(currently unreleased, in-dev)
+The settings name is "oceanCraftWaveInteractions". If this is enabled, waves will be collidable and ships will be able to interact with them
+
+![](https://thumbs.gfycat.com/SplendidCelebratedDodobird-size_restricted.gif)
+
+The interactions will be applied to ships under a max altitude "maxWaveInteractionShipAltitude" defined per-planet.
+
+If this is enabled, it will also be used to check when the camera goes under water and switch to underwater shading dynamically, whereas without it underwater will be switched on only under a camera atltiude of zero.
+
+This isn't performance-intensive at all, but it requires async GPU readback support (Directx 11 only for now). The higher your framerate the better the experience will be, the lower your framerate, the more latency there will be between the wave moving and the interaction happening.
 
 #### Sunflare tab:
 
 ##### Lens flare shader (fullLensFlareReplacement)
 
-Set to True or False, replaces the stock sunflare shader with a custom shader (that can occlude objects).
+Set to True or False, replaces the stock sunflare shader with a custom shader (that can render on top objects).
 
-TODO: pictures of before/after
+Left: Stock flare. Right: Scatterer flare
+
+![](https://i.imgur.com/bYX7fMn.jpg)
 
 #### Lighting tab:
 
