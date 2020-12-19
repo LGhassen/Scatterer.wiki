@@ -3,6 +3,7 @@ This section describes the basic mod settings, it's aimed at end-users
 - [Accessing the settings](#accessing-the-settings)
 - [Settings description](#settings-description)
   * [Scattering tab](#scattering-tab)
+    + [Godrays (useGodrays)](#godrays-usegodrays)
   * [Ocean tab](#ocean-tab)
     + [Ocean shaders toggle (useOceanShaders)](#ocean-shaders-toggle-useOceanShaders)
     + [Fourier grid size (m_fourierGridSize)](#fourier-grid-size-m_fouriergridsize)
