@@ -33,6 +33,10 @@ The planets list file has the following structure
 				key = value
 			}
         	}
+        	sunflares
+        	{
+        		...
+        	}
    	 }
 
 Key values to use in the planetsList file:
