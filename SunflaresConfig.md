@@ -57,6 +57,8 @@ Where the name is the celestial body's name, and has to match the name entered i
 
 SyntaxVersion determines the version of the syntax used. SyntaxVersion 1 refers to the original syntax format that was added since sunflares were created. If no syntax version is entered in the config file, it will default to 1 to keep compatibility with older configs that existed before version 2 was added.
 
+If you are creating a new sunflare, just use syntax version 2.
+
 #### Syntax version 2
 
 #### Syntax version 1
