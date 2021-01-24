@@ -19,7 +19,7 @@ Sunflares can be configured from the in-game UI starting from scatterer version 
 # Configuration
 ## Planets list
 
-The planets list file serves as a "master list" and holds the general settings for planets and sunflares. Simply list the name of the CelestialBody to add a sunflare to here, and a corresponding sunflare will be loaded from the matching sunflare config file.
+For versions 0.0723 and prior, the planets list file serves as a "master list" and holds the general settings for planets and sunflares. Simply list the name of the CelestialBody to add a sunflare to here, and a corresponding sunflare will be loaded from the matching sunflare config file. This is no longer needed from version 0.0765 onwards, only the sunflare config.
 
 Structure of the planetsList file:
 
