@@ -39,6 +39,16 @@ Structure of the planetsList file:
 
 ### Flares and Ghosts
 
+A scatterer sunflare is composed of flares and ghosts. The distinction is very simple, flares are centered on the sun, while ghosts can move around on an invisible line in the direction going from the center of the sun to the center of the screen (and beyond). Flares can vary in brightness and scale, while ghosts have a fixed scale and vary only in brightness.
+
+Example:
+
+Flares only:
+![](https://thumbs.gfycat.com/WiltedUnfinishedJoey-size_restricted.gif)
+
+Flares+ghosts:
+![](https://thumbs.gfycat.com/EnormousPopularCougar-size_restricted.gif)
+
 ### Config format
 
 A sunflare config file has the following structure
