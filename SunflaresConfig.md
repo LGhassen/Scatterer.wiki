@@ -96,7 +96,8 @@ The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.
 
 V2 syntax for the stock sun:
 
-`Scatterer_sunflare
+`
+Scatterer_sunflare
 {
     Sun
     {
@@ -211,11 +212,13 @@ V2 syntax for the stock sun:
             }
         }
     }
-}`
+}
+`
 
 V1 syntax for the stock sun
 
-`Scatterer_sunflare
+`
+Scatterer_sunflare
 {
 	Sun
 	{
@@ -272,4 +275,5 @@ V1 syntax for the stock sun
 		
 		}
 	}
-}`
+}
+`
