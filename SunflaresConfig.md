@@ -2,6 +2,7 @@ This section describes how to configure sunflares, it is aimed at modders and ad
 
 - [Overview](#overview)
 - [Configuration](#configuration)
+  * [Modifying sunflares in-game](#modifying-sunflares-in-game)
   * [Planets list](#planets-list)
   * [Sunflare configuration](#sunflare-configuration)
     + [Flares and Ghosts](#flares-and-ghosts)
