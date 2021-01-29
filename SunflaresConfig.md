@@ -94,186 +94,184 @@ The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.
 
 ### Config examples
 
-V2 syntax for the stock sun:
+#### V2 syntax for the stock sun:
 
-`
-Scatterer_sunflare
-{
-    Sun
-    {
-        syntaxVersion = 2
-        flareColor = 1.0,1.0,1.0
-        flares
-        {
-            Item
-            {
-                texture = scatterer/config/Sunflares/Sun/sunFlare.png
-                displayAspectRatio = 1
-                scaleCurve
-                {
-                    key = 1 5 0 -0.200
-                    key = 55 1.05 -0.007 -0.0012
-                    key = 2500 0.2 0 0
-                }
-                intensityCurve
-                {
-                    key = 2 0.0 0 0
-                    key = 11 0.6 0 0
-                }
-            }
-            Item
-            {
-                texture = scatterer/config/Sunflares/Sun/sunSpikes.png
-                displayAspectRatio = 1
-                scaleCurve
-                {
-                    key = 1 5 0 -0.200
-                    key = 55 1.05 -0.007 -0.0012
-                    key = 2500 0.0 0 0
-                }
-                intensityCurve
-                {
-                    key = 2 0.0 0 0
-                    key = 11 0.6 0 0
-                }
-            }
-        }
-        ghosts
-        {
-            Item
-            {
-                texture = scatterer/config/Sunflares/Sun/Ghost1.png
-                intensityCurve
-                {
-                    key = 2 0.0 0 0
-                    key = 11 1 0 0
-                    key = 500 1 0 0
-                    key = 2500 0 0 0
-                }
-                instances
-                {
-                    Item
-                    {
-                        intensityMultiplier = 0.54
-                        displayAspectRatio = 0.65
-                        scale = 0.434
-                        sunToScreenCenterPosition = 0.5
-                    }
-                    Item
-                    {
-                        intensityMultiplier = 0.54
-                        displayAspectRatio = 1
-                        scale = 0.166
-                        sunToScreenCenterPosition = 0.7
-                    }
-                }
-            }
-            Item
-            {
-                texture = scatterer/config/Sunflares/Sun/Ghost2.png
-                intensityCurve
-                {
-                    key = 2 0 0 0
-                    key = 11 1 0 0
-                    key = 500 1 0 0
-                    key = 2500 0 0 0
-                }
-                instances
-                {
-                    Item
-                    {
-                        intensityMultiplier = 0.135
-                        displayAspectRatio = 1
-                        scale = 0.333
-                        sunToScreenCenterPosition = 0.9
-                    }
-                    Item
-                    {
-                        intensityMultiplier = 0.054
-                        displayAspectRatio = 1
-                        scale = 0.125
-                        sunToScreenCenterPosition = 1.1
-                    }
-                    Item
-                    {
-                        intensityMultiplier = 0.054
-                        displayAspectRatio = 1
-                        scale = 0.25
-                        sunToScreenCenterPosition = 1.3
-                    }
-                    Item
-                    {
-                        intensityMultiplier = 0.054
-                        displayAspectRatio = 1
-                        scale = 0.2
-                        sunToScreenCenterPosition = 1.5
-                    }
-                }
-            }
-        }
-    }
-}
-`
-
-V1 syntax for the stock sun
-
-`
-Scatterer_sunflare
-{
-	Sun
+	Scatterer_sunflare
 	{
-		assetPath = scatterer/config/Sunflares/Sun
+	    Sun
+	    {
+	        syntaxVersion = 2
+	        flareColor = 1.0,1.0,1.0
+	        flares
+	        {
+	            Item
+	            {
+	                texture = scatterer/config/Sunflares/Sun/sunFlare.png
+	                displayAspectRatio = 1
+	                scaleCurve
+	                {
+	                    key = 1 5 0 -0.200
+	                    key = 55 1.05 -0.007 -0.0012
+	                    key = 2500 0.2 0 0
+	                }
+	                intensityCurve
+	                {
+	                    key = 2 0.0 0 0
+	                    key = 11 0.6 0 0
+	                }
+	            }
+	            Item
+	            {
+	                texture = scatterer/config/Sunflares/Sun/sunSpikes.png
+	                displayAspectRatio = 1
+	                scaleCurve
+	                {
+	                    key = 1 5 0 -0.200
+	                    key = 55 1.05 -0.007 -0.0012
+	                    key = 2500 0.0 0 0
+	                }
+	                intensityCurve
+	                {
+	                    key = 2 0.0 0 0
+	                    key = 11 0.6 0 0
+	                }
+	            }
+	        }
+	        ghosts
+	        {
+	            Item
+	            {
+	                texture = scatterer/config/Sunflares/Sun/Ghost1.png
+	                intensityCurve
+	                {
+	                    key = 2 0.0 0 0
+	                    key = 11 1 0 0
+	                    key = 500 1 0 0
+	                    key = 2500 0 0 0
+	                }
+	                instances
+	                {
+	                    Item
+	                    {
+	                        intensityMultiplier = 0.54
+	                        displayAspectRatio = 0.65
+	                        scale = 0.434
+	                        sunToScreenCenterPosition = 0.5
+	                    }
+	                    Item
+	                    {
+	                        intensityMultiplier = 0.54
+	                        displayAspectRatio = 1
+	                        scale = 0.166
+	                        sunToScreenCenterPosition = 0.7
+	                    }
+	                }
+	            }
+	            Item
+	            {
+	                texture = scatterer/config/Sunflares/Sun/Ghost2.png
+	                intensityCurve
+	                {
+	                    key = 2 0 0 0
+	                    key = 11 1 0 0
+	                    key = 500 1 0 0
+	                    key = 2500 0 0 0
+	                }
+	                instances
+	                {
+	                    Item
+	                    {
+	                        intensityMultiplier = 0.135
+	                        displayAspectRatio = 1
+	                        scale = 0.333
+	                        sunToScreenCenterPosition = 0.9
+	                    }
+	                    Item
+	                    {
+	                        intensityMultiplier = 0.054
+	                        displayAspectRatio = 1
+	                        scale = 0.125
+	                        sunToScreenCenterPosition = 1.1
+	                    }
+	                    Item
+	                    {
+	                        intensityMultiplier = 0.054
+	                        displayAspectRatio = 1
+	                        scale = 0.25
+	                        sunToScreenCenterPosition = 1.3
+	                    }
+	                    Item
+	                    {
+	                        intensityMultiplier = 0.054
+	                        displayAspectRatio = 1
+	                        scale = 0.2
+	                        sunToScreenCenterPosition = 1.5
+	                    }
+	                }
+	            }
+	        }
+	    }
+	}
 
-		flareColor = 1.0,1.0,1.0
+#### V1 syntax for the stock sun
 
-		//sunFlare.png
-		flareSettings = 0.45,1,0.85
+	Scatterer_sunflare
+	{
 		
-		//sunSpikes.png
-		spikesSettings = 0.6,1,1
-		
-		sunGlareFadeDistance = 250000
-
-		ghostFadeDistance = 13500000
-		
-		//Ghost1.png
-		ghost1SettingsList1  //2 used slots, 2 unused
+		Sun
+	
 		{
-			Item = 0.54,0.65,2.3,0.5
-			Item = 0.54,1,6,0.7
-		}
-		
-		//4 more unused slots for ghost 1
-		ghost1SettingsList2
-		{
-		
-		}
-		
-		//Ghost2.png
-		ghost2SettingsList1
-		{
-			Item = 0.135,1,3,0.9
-			Item = 0.054,1,8,1.1
-			Item = 0.054,1,4,1.3
-			Item = 0.054,1,5,1.5
-		}
-		
-		//4 more unused slots for ghost 2
-		ghost2SettingsList2
-		{
-		
-		}
-		
-		//8 unused slots for ghost 3
-		ghost3SettingsList1
-		{
-		
-		}
-		
-		ghost3SettingsList2
-		{
-		
+			assetPath = scatterer/config/Sunflares/Sun
+	
+			flareColor = 1.0,1.0,1.0
+	
+			//sunFlare.png
+			flareSettings = 0.45,1,0.85
+			
+			//sunSpikes.png
+			spikesSettings = 0.6,1,1
+			
+			sunGlareFadeDistance = 250000
+	
+			ghostFadeDistance = 13500000
+			
+			//Ghost1.png
+			ghost1SettingsList1  //2 used slots, 2 unused
+			{
+				Item = 0.54,0.65,2.3,0.5
+				Item = 0.54,1,6,0.7
+			}
+			
+			//4 more unused slots for ghost 1
+			ghost1SettingsList2
+			{
+			
+			}
+			
+			//Ghost2.png
+			ghost2SettingsList1
+			{
+				Item = 0.135,1,3,0.9
+				Item = 0.054,1,8,1.1
+				Item = 0.054,1,4,1.3
+				Item = 0.054,1,5,1.5
+			}
+			
+			//4 more unused slots for ghost 2
+			ghost2SettingsList2
+			{
+			
+			}
+			
+			//8 unused slots for ghost 3
+			ghost3SettingsList1
+			{
+			
+			}
+			
+			ghost3SettingsList2
+			{
+			
+			}
 		}
 	}
-}
-`
