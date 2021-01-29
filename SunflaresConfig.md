@@ -8,7 +8,6 @@ This section describes how to configure sunflares, it is aimed at modders and ad
     + [Config format](#config-format)
       - [Syntax version 2](#syntax-version-2)
       - [Syntax version 1](#syntax-version-1)
-    + [Config Examples](#config-examples)
 
 # Overview
 
@@ -77,24 +76,57 @@ Both syntax versions take:
 
 #### Syntax version 2
 
-#### Syntax version 1
+A syntax version 2 sunflare config file has the following structure
 
-This is the old version of the syntax and has a few limitations on how much control it offers and some hardcoded texture names.
+	Scatterer_sunflare
+	{
+		name
+		{
+			syntaxVersion = 2
+			flareColor = value
+			flares
+			{
+				Item
+				{
+					key = value
+					...
+				}
+				...
+			}
+			ghosts
+			{
+				Item
+				{
+					key = value
+					...
+				}
+				...
+			}
+		}
+	}
 
-The flare texture names are hardcoded to "sunFlare.png" and "sunSpikes.png". Despite the difference in name they both function the same way. Both textures need to be included even if not in use.
-
-The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.png". All 3 textures need to be included even if not in use.
+##### Keys/Values for flares
 
 | Variable      | Description | Example |
 | ------------- |-------------  |-------|
-| assetPath      | path to sunflare textures, relative to GameData     | "assetPath = scatterer/config/Sunflares/Sun"
-| flareColor     | color of the sunflare      | "flareColor = 1.0,1.0,1.0" for white
-| flareSettings  | settings for the first flare ("sunFlare.png"), the values are intensity, aspect ratio, and the inverse of scale (1/scale). The intensity is the brightness of the flare. Aspect ratio refers to the aspect ratio you want the flare to be displayed in, regardless of the aspect ratio of your texture, 1 will always display a square texture. The aspect ratio is expressed as height/width, meaning 0.5 will produce a wide texture. Inverse scale means a smaller value will produce a bigger flare, scales are passed to the shader as inverses and this was left this way as an oversight.    | "flareSettings = 1.0,1.0,1.0" for a bright square flare. "flareSettings = 1.0,0.5,0.7" for a bigger and wider flare
-| spikesSettings | same as above but for for the second flare ("sunSpikes.png")     | "spikesSettings = 0.6,1,1"
+| texture       | path to flare texture, relative to GameData, can be .dds DXT1 or DXT5, .png or .jpg. Note that everything in the sunflare shader is additive, meaning alpha channel is not used, and black is the equivalent of transparent.    | "texture = scatterer/config/Sunflares/Sun/sunFlare.png"
+| displayAspectRatio    | The aspect ratio the flare will be displayed in, regardless of the actual aspect ratio of the texture file. In height/width      | "displayAspectRatio = 1" for a square aspect ratio. "displayAspectRatio = 0.5" for a horizontal rectangle.
+| scaleCurve  |  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) determining the scale of the flare, over the distance to the parent body. The unit for the distance used is the parent body's radius, that way flares will port easily to differently sized bodies. Recommend using a curve editor to modify curves, [example](https://forum.kerbalspaceprogram.com/index.php?/topic/112317-18-amazing-curve-editor-13/), [other example](https://forum.kerbalspaceprogram.com/index.php?/topic/75187-unity-floatcurve-editor-10/)   | { <br />  key = 1 5 0 -0.200 <br />    key = 55 1.05 -0.007 -0.0012  <br />   key = 2500 0.2 0 0 <br /> }
+| intensityCurve  |  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) determining the intensity/brightness of the flare, over the distance to the parent body.  | { <br />  key = 2 0.0 0 0 <br />    key = 11 0.6 0 0  <br /> }
 
-### Config examples
+##### Keys/Values for ghosts
 
-#### V2 syntax for the stock sun:
+| Variable      | Description | Example |
+| ------------- |-------------  |-------|
+| texture       | Path to ghost texture, relative to GameData, can be .dds DXT1 or DXT5, .png or .jpg. Note that everything in the sunflare shader is additive, meaning alpha channel is not used, and black is the equivalent of transparent.    | "texture = scatterer/config/Sunflares/Sun/Ghost1.png"
+| intensityCurve  |  A [float curve](https://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/) determining the intensity/brightness of the ghost, over the distance to the parent body.  | {<br /> key = 2 0 0 0 <br /> key = 11 1 0 0 <br /> key = 500 1 0 0 <br /> key = 2500 0 0 0 <br /> }
+| instances |  A list of different settings for 8 maximum instances of the ghost. Each ghost texture can be used up to 8 times with different settings, refer to the full example below     |instances<br />{<br /> Item {... } <br />  Item {... } <br /> } <br />
+| instances.Item.intensityMultiplier | An intensity/brightness multiplier. The final brightness for the ghost instance will be the product of the value from the curve above and the multiplier for this instance. | "intensityMultiplier = 0.5"
+| instances.Item.displayAspectRatio| The aspect ratio the flare will be displayed in, regardless of the actual aspect ratio of the texture file. In height/width| "displayAspectRatio = 1" for a square aspect ratio. "displayAspectRatio = 0.5" for a horizontal rectangle.
+| instances.Item.scale| The scale of this ghost | scale = 1
+| instances.Item.sunToScreenCenterPosition| Unlike flares, ghosts aren't locked to the position of the parent body on screen. They can be anywhere on a line defined by the parent body and the center of the screen. 0 is the parent star/body's position, 1 is the center of the screen, 2 is the opposite position of the body relative to the screen center. Values can be higher or lower, positive or negative  | sunToScreenCenterPosition = 0.9
+
+##### Full example for the stock sun
 
 	Scatterer_sunflare
 	{
@@ -213,7 +245,22 @@ The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.
 	    }
 	}
 
-#### V1 syntax for the stock sun
+#### Syntax version 1
+
+This is the old version of the syntax and has a few limitations on how much control it offers and some hardcoded texture names.
+
+The flare texture names are hardcoded to "sunFlare.png" and "sunSpikes.png". Despite the difference in name they both function the same way. Both textures need to be included even if not in use.
+
+The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.png". All 3 textures need to be included even if not in use.
+
+| Variable      | Description | Example |
+| ------------- |-------------  |-------|
+| assetPath      | path to sunflare textures, relative to GameData     | "assetPath = scatterer/config/Sunflares/Sun"
+| flareColor     | color of the sunflare      | "flareColor = 1.0,1.0,1.0" for white
+| flareSettings  | settings for the first flare ("sunFlare.png"), the values are intensity, aspect ratio, and the inverse of scale (1/scale). The intensity is the brightness of the flare. Aspect ratio refers to the aspect ratio you want the flare to be displayed in, regardless of the aspect ratio of your texture, 1 will always display a square texture. The aspect ratio is expressed as height/width, meaning 0.5 will produce a wide texture. Inverse scale means a smaller value will produce a bigger flare, scales are passed to the shader as inverses and this was left this way as an oversight.    | "flareSettings = 1.0,1.0,1.0" for a bright square flare. "flareSettings = 1.0,0.5,0.7" for a bigger and wider flare
+| spikesSettings | same as above but for for the second flare ("sunSpikes.png")     | "spikesSettings = 0.6,1,1"
+
+##### Full example for the stock sun
 
 	Scatterer_sunflare
 	{
