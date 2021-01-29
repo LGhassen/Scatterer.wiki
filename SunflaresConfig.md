@@ -264,7 +264,10 @@ The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.
 | assetPath      | path to sunflare textures, relative to GameData     | "assetPath = scatterer/config/Sunflares/Sun"
 | flareColor     | color of the sunflare      | "flareColor = 1.0,1.0,1.0" for white
 | flareSettings  | settings for the first flare ("sunFlare.png"), the values are intensity, aspect ratio, and the inverse of scale (1/scale). The intensity is the brightness of the flare. Aspect ratio refers to the aspect ratio you want the flare to be displayed in, regardless of the aspect ratio of your texture, 1 will always display a square texture. The aspect ratio is expressed as height/width, meaning 0.5 will produce a wide texture. Inverse scale means a smaller value will produce a bigger flare, scales are passed to the shader as inverses and this was left this way as an oversight.    | "flareSettings = 1.0,1.0,1.0" for a bright square flare. "flareSettings = 1.0,0.5,0.7" for a bigger and wider flare
-| spikesSettings | same as above but for for the second flare ("sunSpikes.png")     | "spikesSettings = 0.6,1,1"
+| spikesSettings | same as above but for for the second flare ("sunSpikes.png")     | "spikesSettings = 0.6,1,1"*
+| sunGlareFadeDistance | |
+| ghostFadeDistance | |
+| ghostSettingsList  | | 
 
 ##### Full example for the stock sun
 
