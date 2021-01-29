@@ -70,16 +70,20 @@ SyntaxVersion determines the version of the syntax used. SyntaxVersion 1 refers 
 
 If you are creating a new sunflare, just use syntax version 2.
 
+Both syntax versions take:
+* 2 flare textures: each can have 1 instance, configurable separately for intensity, aspect ratio and scale.
+
+* 3 ghost textures: each can have 8 instances, configurable separately for intensity, aspect ratio, scale and position.
+
 #### Syntax version 2
 
 #### Syntax version 1
 
 This is the old version of the syntax and has a few limitations on how much control it offers and some hardcoded texture names.
 
-It takes:
-* 2 flare textures: each can have 1 instance, configurable separately for intensity, aspect ratio and scale. The flare texture names are hardcoded to "sunFlare.png" and "sunSpikes.png". Despite the difference in name they both function the same way. Both textures need to be included even if not in use.
+The flare texture names are hardcoded to "sunFlare.png" and "sunSpikes.png". Despite the difference in name they both function the same way. Both textures need to be included even if not in use.
 
-* 3 ghost textures: each can have 8 instances, configurable separately for intensity, aspect ratio, scale and position. The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.png". All 3 textures need to be included even if not in use.
+The ghost texture names are hardcoded to "Ghost1.png", "Ghost2.png" and "Ghost3.png". All 3 textures need to be included even if not in use.
 
 | Variable      | Description | Example |
 | ------------- |-------------  |-------|
