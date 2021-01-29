@@ -16,6 +16,11 @@ Sunflares in Scatterer require an entry in the global planets list file, and a p
 Sunflares can be configured from the in-game UI starting from scatterer version 0.0760.
 
 # Configuration
+
+## Modifying sunflares in-game
+
+From version 0.0765 onwards, it is possible to modify the sunflares in-game from the UI. This is the recommended way to configure them as it allows having immediate feedback. The UI is accessible with Alt+F11 by default. Changes made here are not permanent, so they have to be copied manually or they will be lost when changing scenes or exiting the game (though they will be logged to the game's log file every time a new config is applied).
+
 ## Planets list
 
 For versions 0.0723 and prior, the planets list file serves as a "master list" and holds the general settings for planets and sunflares. Simply list the name of the CelestialBody to add a sunflare to here, and a corresponding sunflare will be loaded from the matching sunflare config file. This is no longer needed from version 0.0765 onwards (currently unreleased), only the sunflare config.
