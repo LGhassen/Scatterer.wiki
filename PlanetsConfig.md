@@ -50,9 +50,23 @@ Key values to use in the planetsList file:
 | hasOcean | If the planet has an ocean. When this is enabled and the ocean shaders are enabled, an ocean config will be loaded for the planet. | "hasOcean = True" |
 | flatScaledSpaceModel | If the scaled space planet (the planet as seen from high orbit or map view) should have flat, uniform atmospheric scattering, or the scattering should respect the planet's features (mountains etc), see comparison: ![](https://i.imgur.com/qHxcgPZ.jpg) Also, in some cases where the planet's model does not have enough detail, surface polygons can be shaded as features, which makes the polygonal nature result in very apparent artifacts: ![](https://i.imgur.com/bNTTCe2.jpg) in this case enable flat shading to avoid them. | "flatScaledSpaceModel = True" |
 | usesCloudIntegration | If the planet should show scattering and extinction effects on it's EVE clouds (if they are available) | "usesCloudIntegration = True" |
+| cloudIntegrationUsesScattererSunColors | When set to false, will use the real sun colors for clouds (for main sun and secondary suns), when true will use Scatterer's sun colors, defaults to false. | "cloudIntegrationUsesScattererSunColors = False" |
 | mainSunCelestialBody | The name of the celestial body of the sun lighting this planet. | "mainSunCelestialBody = Sun" |
 | sunColor | Color of sunlight, can be modified for colored suns, will affect the scattering look. | "sunColor = 1.0,1.0,1.0" for standard white sunlight |
+| sunsUseIntensityCurves | When set to true, both main sun and secondary suns will use the intensity from the star's intensity curve. Useful for planets on elliptical orbits. Defaults to false for retro-compatibility. | "sunsUseIntensityCurves = True" |
 | eclipseCasters | A list of bodies that can cast eclipses on this planet, Items should be separated by a line break. | eclipseCasters { Item = Mun } |
+| secondarySuns | A list of secondary suns that can light up the planet. Secondary suns don't cast shadows, eclipses, godrays, cloud shadows and caustics. Each secondary sun has a name and sunColor, maximum of 4 secondary suns | 			secondarySuns
+			{
+				Item
+				{
+					celestialBodyName = Tatoo I
+					sunColor = 0.9,0.8,0.7
+				}
+				Item
+				{
+					celestialBodyName = Tatoo II
+					sunColor = 0.7,0.6,0.5
+				} } |
 
 ## Atmosphere configuration
 
