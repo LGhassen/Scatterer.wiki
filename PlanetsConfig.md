@@ -55,7 +55,7 @@ Key values to use in the planetsList file:
 | sunColor | Color of sunlight, can be modified for colored suns, will affect the scattering look. | "sunColor = 1.0,1.0,1.0" for standard white sunlight |
 | sunsUseIntensityCurves | When set to true, both main sun and secondary suns will use the intensity from the star's intensity curve. Useful for planets on elliptical orbits. Defaults to false for retro-compatibility. | "sunsUseIntensityCurves = True" |
 | eclipseCasters | A list of bodies that can cast eclipses on this planet, Items should be separated by a line break. | eclipseCasters { Item = Mun } |
-| secondarySuns | A list of secondary suns that can light up the planet. Secondary suns don't cast shadows, eclipses, godrays, cloud shadows and caustics. Each secondary sun has a name and sunColor, maximum of 4 secondary suns | 			secondarySuns { Item { celestialBodyName = Tatoo I sunColor = 0.9,0.8,0.7 } Item { celestialBodyName = Tatoo II sunColor = 0.7,0.6,0.5 } } |
+| secondarySuns | A list of secondary suns that can light up the planet. Secondary suns don't cast shadows, eclipses, godrays, cloud shadows and caustics. Each secondary sun has a name and sunColor, maximum of 4 secondary suns | 			secondarySuns\{ Item { celestialBodyName = Tatoo I sunColor = 0.9,0.8,0.7 } Item { celestialBodyName = Tatoo II sunColor = 0.7,0.6,0.5 } } |
 
 ## Atmosphere configuration
 
