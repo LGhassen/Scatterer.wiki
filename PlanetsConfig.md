@@ -31,6 +31,16 @@ The planets list file has the following structure
 			Item
 			{
 				key = value
+				...
+				secondarySuns
+				{
+					Item
+			                {
+				                key = value
+				                ...
+			                }
+			                ...
+			        }
 			}
         	}
         	sunflares
