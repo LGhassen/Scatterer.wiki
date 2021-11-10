@@ -148,4 +148,8 @@ You can browse between the config points, delete and add new ones in the UI. Alw
 
 ### Generating precomputed atmospheric scattering tables
 
+Since version 0.0824 you can just generate the atmosphere directly in-game, from the atmosphere tab in the UI.
+
+Previous versions need to use the config tool to export atmosphere files.
+
 ## Ocean configuration
