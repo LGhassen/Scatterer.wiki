@@ -21,6 +21,3 @@ Forum thread: https://forum.kerbalspaceprogram.com/index.php?/topic/103963-scatt
 * [General mod settings](https://github.com/LGhassen/Scatterer/wiki/GeneralConfig)
 * [Configuring planetary effects](https://github.com/LGhassen/Scatterer/wiki/PlanetsConfig)
 * [Configuring sunflares](https://github.com/LGhassen/Scatterer/wiki/SunflaresConfig)
-
-### Issue Workarounds
-* [Rescale](https://github.com/LGhassen/Scatterer/wiki/Rescale-RSS)
